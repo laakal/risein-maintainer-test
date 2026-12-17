@@ -1,2 +1,8 @@
 # risein-maintainer-test
-Test repo for Rise In maintainer flow (issues, apply, assign, confirm)
+
+Tiny string helpers used to test the Rise In maintainer flow.
+
+```js
+import { slugify } from './src/slugify.js';
+slugify('Hello World'); // 'hello-world'
+```
